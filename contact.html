@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c5c5d3",
+                    "on-tertiary-fixed": "#151c27",
+                    "surface-container-low": "#f3f4f6",
+                    "on-tertiary-container": "#a5acbb",
+                    "on-surface-variant": "#444651",
+                    "surface-dim": "#d9dadc",
+                    "on-primary-container": "#90a8ff",
+                    "surface-container-high": "#e7e8ea",
+                    "inverse-surface": "#2e3132",
+                    "primary-fixed": "#dce1ff",
+                    "secondary": "#0058be",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#edeef0",
+                    "tertiary-container": "#39404d",
+                    "on-background": "#191c1e",
+                    "tertiary-fixed": "#dce2f3",
+                    "surface-bright": "#f8f9fb",
+                    "on-primary-fixed-variant": "#264191",
+                    "tertiary": "#232a36",
+                    "background": "#f8f9fb",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#2170e4",
+                    "primary-container": "#1e3a8a",
+                    "outline": "#757682",
+                    "inverse-on-surface": "#f0f1f3",
+                    "secondary-fixed": "#d8e2ff",
+                    "primary": "#00236f",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e1e2e4",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "surface": "#f8f9fb",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#b6c4ff",
+                    "surface-tint": "#4059aa",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-primary-fixed": "#00164e",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "on-surface": "#191c1e",
+                    "on-secondary-fixed": "#001a42",
+                    "surface-variant": "#e1e2e4",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "on-tertiary-fixed-variant": "#404754"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "md": "16px",
+                    "container-max": "1280px",
+                    "lg": "24px",
+                    "xxl": "48px",
+                    "margin-desktop": "40px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "xl": "32px",
+                    "xs": "8px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .contact-shadow {
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .map-gradient {
+            background: linear-gradient(180deg, rgba(248, 249, 251, 0) 0%, rgba(248, 249, 251, 1) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="sticky top-0 full-width bg-surface/90 backdrop-blur-md shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</div>
+<span class="text-headline-md font-headline-md font-bold text-primary">SENHR</span>
+</div>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="home.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="services.html">Services</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors font-label-md text-label-md" href="gallery.html">Gallery</a>
+<a class="text-secondary font-semibold border-b-2 border-secondary pb-1 text-label-md font-label-md" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg text-label-md font-label-md hover:opacity-90 active:scale-95 transition-all">
+                    Hire Talent
+                </button>
+</div>
+</div>
+</header>
+<main class="w-full">
+<!-- Page Header -->
+<section class="py-xxl px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col items-center text-center max-w-3xl mx-auto">
+<span class="text-primary font-bold text-label-sm tracking-widest uppercase mb-base">Get in Touch</span>
+<h1 class="text-display-lg font-display-lg text-primary mb-md">Contact Us</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant">We're here to bridge the gap between world-class talent and industry-leading organizations. Reach out today to start your journey.</p>
+</div>
+</section>
+<!-- Contact Cards & Form Bento-ish Layout -->
+<section class="pb-xxl px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Info Column -->
+<div class="lg:col-span-5 space-y-gutter">
+<!-- Address Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl contact-shadow border border-outline-variant/10 flex gap-md items-start group hover:border-primary/20 transition-colors">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h3 class="text-headline-md font-headline-md text-primary mb-xs">Visit Our Office</h3>
+<p class="text-on-surface-variant leading-relaxed">123 Executive Plaza, Business District<br/>Manhattan, New York 10001</p>
+</div>
+</div>
+<!-- Phone Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl contact-shadow border border-outline-variant/10 flex gap-md items-start group hover:border-primary/20 transition-colors">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<h3 class="text-headline-md font-headline-md text-primary mb-xs">Call Us</h3>
+<p class="text-on-surface-variant">+1 (555) 234-5678</p>
+<p class="text-on-surface-variant">Mon - Fri, 9am - 6pm EST</p>
+</div>
+</div>
+<!-- Email Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl contact-shadow border border-outline-variant/10 flex gap-md items-start group hover:border-primary/20 transition-colors">
+<div class="w-12 h-12 bg-surface-container-low rounded-lg flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<h3 class="text-headline-md font-headline-md text-primary mb-xs">Email Support</h3>
+<p class="text-on-surface-variant">contact@senhr.com</p>
+<p class="text-on-surface-variant">hr-solutions@senhr.com</p>
+</div>
+</div>
+</div>
+<!-- Contact Form Column -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container-lowest p-xl rounded-xl contact-shadow border border-outline-variant/10">
+<form class="space-y-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="flex flex-col gap-base">
+<label class="text-label-md font-label-md text-primary">Full Name</label>
+<input class="bg-surface-container-low border-outline-variant/30 rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-on-surface-variant/50" placeholder="John Doe" type="text"/>
+</div>
+<div class="flex flex-col gap-base">
+<label class="text-label-md font-label-md text-primary">Email Address</label>
+<input class="bg-surface-container-low border-outline-variant/30 rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-on-surface-variant/50" placeholder="john@company.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-base">
+<label class="text-label-md font-label-md text-primary">Phone Number</label>
+<input class="bg-surface-container-low border-outline-variant/30 rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-on-surface-variant/50" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div class="flex flex-col gap-base">
+<label class="text-label-md font-label-md text-primary">How can we help?</label>
+<textarea class="bg-surface-container-low border-outline-variant/30 rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-on-surface-variant/50 resize-none" placeholder="Tell us about your hiring needs or career goals..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-lg rounded-lg font-headline-md text-headline-md hover:bg-primary-container hover:text-on-primary-container transition-all shadow-lg active:scale-[0.98]" type="submit">
+                                Send Message
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Google Maps Placeholder -->
+<section class="relative h-[500px] w-full overflow-hidden">
+<div class="absolute inset-0 bg-surface-dim flex items-center justify-center">
+<img class="w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-700" data-alt="A high-angle, professional overhead map view of a modern city center in a light mode aesthetic. The map features clean lines, soft grey streets, and subtle blue highlights for key landmarks. The lighting is bright and even, conveying a sense of organized urban planning and corporate accessibility. The style is minimalist and high-end, matching a premium consultancy brand." data-location="New York" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARGWTbeZ6YRj3s5USrxYBdZa35OtNY2hI1ySk-5E6Sh21EObrK_bOe_GFX0QWQ8fJDzr5VNTWOHr1VlJeXTXtHd2QxS91Q4fp97Fv7p5i3cDumqZL17xKzaqjEZTOHQy2KrdqtfFcvTv9lbJbJMvfTBGivvmmSnOAZS1EDS8NUMXkmPys9_YehjaP7Ud8uf3m-LHTPuUAqkDJj6VvWf6H_b7n2_c5yDgZ7EKIEtFDqNXr8Hqm62G4jf8TjgwlW-XtzKO_66WK8YYY"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-primary text-on-primary px-lg py-md rounded-full shadow-2xl flex items-center gap-xs animate-bounce">
+<span class="material-symbols-outlined" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="text-label-md font-label-md">SENHR HQ</span>
+</div>
+</div>
+</div>
+<!-- Bottom Fade for smooth transition -->
+<div class="absolute bottom-0 left-0 right-0 h-32 map-gradient"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary py-xxl border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="flex items-center gap-xs mb-lg">
+<div class="w-8 h-8 bg-on-tertiary rounded flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="business_center">business_center</span>
+</div>
+<span class="text-headline-md font-headline-md text-on-tertiary">SENHR</span>
+</div>
+<p class="text-label-sm font-label-sm text-on-tertiary/60 leading-relaxed">
+                    Empowering businesses through exceptional talent acquisition and innovative HR strategies since 2012.
+                </p>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-on-tertiary mb-lg uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-sm">
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Home</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">About Us</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Services</a></li>
+<li><a class="text-secondary-fixed font-bold text-body-md font-body-md" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-on-tertiary mb-lg uppercase tracking-wider">Services</h4>
+<ul class="space-y-sm text-on-tertiary/80 text-body-md font-body-md">
+<li>Executive Search</li>
+<li>Temporary Staffing</li>
+<li>Payroll Management</li>
+<li>HR Consulting</li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-on-tertiary mb-lg uppercase tracking-wider">Newsletter</h4>
+<div class="flex flex-col gap-sm">
+<p class="text-label-sm font-label-sm text-on-tertiary/60">Subscribe for market insights.</p>
+<div class="flex">
+<input class="bg-tertiary-container border-none rounded-l-lg p-sm w-full text-on-tertiary focus:ring-1 focus:ring-primary-fixed-dim outline-none" placeholder="Email" type="email"/>
+<button class="bg-primary text-on-primary px-md rounded-r-lg hover:opacity-90">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-xl pt-lg border-t border-outline-variant/10 text-center">
+<p class="text-label-sm font-label-sm text-on-tertiary/40">© 2024 SENHR Manpower Consultancy. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c5c5d3",
+                        "on-tertiary-fixed": "#151c27",
+                        "surface-container-low": "#f3f4f6",
+                        "on-tertiary-container": "#a5acbb",
+                        "on-surface-variant": "#444651",
+                        "surface-dim": "#d9dadc",
+                        "on-primary-container": "#90a8ff",
+                        "surface-container-high": "#e7e8ea",
+                        "inverse-surface": "#2e3132",
+                        "primary-fixed": "#dce1ff",
+                        "secondary": "#0058be",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#edeef0",
+                        "tertiary-container": "#39404d",
+                        "on-background": "#191c1e",
+                        "tertiary-fixed": "#dce2f3",
+                        "surface-bright": "#f8f9fb",
+                        "on-primary-fixed-variant": "#264191",
+                        "tertiary": "#232a36",
+                        "background": "#f8f9fb",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#2170e4",
+                        "primary-container": "#1e3a8a",
+                        "outline": "#757682",
+                        "inverse-on-surface": "#f0f1f3",
+                        "secondary-fixed": "#d8e2ff",
+                        "primary": "#00236f",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e1e2e4",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "surface": "#f8f9fb",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#b6c4ff",
+                        "surface-tint": "#4059aa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#fefcff",
+                        "on-secondary-fixed-variant": "#004395",
+                        "on-primary-fixed": "#00164e",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "on-surface": "#191c1e",
+                        "on-secondary-fixed": "#001a42",
+                        "surface-variant": "#e1e2e4",
+                        "tertiary-fixed-dim": "#c0c7d6",
+                        "on-tertiary-fixed-variant": "#404754"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "container-max": "1280px",
+                        "lg": "24px",
+                        "xxl": "48px",
+                        "margin-desktop": "40px",
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "xl": "32px",
+                        "xs": "8px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #00236f 0%, #1e3a8a 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopAppBar -->
+<header class="sticky top-0 full-width bg-surface/90 backdrop-blur-md shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-sm">
+<img alt="SENHR Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_wL0JhZ2lf0PEtG8b6BLNlztS7InE3JEfNMus5c80EV2pt_6lWcADiZnl81rPBs_gB460mP2gUvhSV5mMMJ0QgRALUU6xDYv8W9EHiMoYdk-timRMVKPkKBgqXefVXOQiKQtI7qTgM9QoNjPGG-1_OZhMkUzZHB6shL0UTs-jkuzCWgmgfiYPt1adTdUa8XMgk6I2X3Tlg29j0mtyW5f7ksbOo8_Zsw8VajDMwE3p4nBxfEGLlu9ext8hVy_K894cG5eHT2bGtbM"/>
+<span class="text-headline-md font-headline-md font-bold text-primary">SENHR</span>
+</div>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-secondary font-semibold border-b-2 border-secondary pb-1 text-label-md font-label-md" href="home.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="services.html">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="contact.html">Contact</a>
+</nav>
+<button class="bg-primary hover:bg-primary-container text-on-primary px-lg py-sm rounded-lg text-label-md font-label-md transition-all duration-200 active:scale-95">
+                Hire Talent
+            </button>
+</div>
+</header>
+<main>
+<!-- Section 1: Hero -->
+<section class="hero-gradient relative overflow-hidden py-xxl md:py-[120px]">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10 text-center md:text-left">
+<div class="max-w-3xl">
+<h1 class="text-on-primary font-display-lg text-display-lg mb-md leading-tight">
+                        Connecting Talent with Opportunity
+                    </h1>
+<p class="text-on-primary/80 font-body-lg text-body-lg mb-xl max-w-2xl">
+                        Expert recruitment and staffing services to help your business grow. We bridge the gap between world-class organizations and top-tier professionals.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-md justify-center md:justify-start">
+<button class="bg-secondary-container hover:bg-secondary text-white px-xl py-md rounded-lg font-label-md text-label-md shadow-lg transition-all active:scale-95">
+                            Hire Talent
+                        </button>
+<button class="bg-transparent border border-on-primary text-on-primary hover:bg-white/10 px-xl py-md rounded-lg font-label-md text-label-md transition-all active:scale-95">
+                            Find Jobs
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: About Preview -->
+<section class="py-xxl bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xxl items-center">
+<div class="relative">
+<div class="rounded-xl overflow-hidden shadow-xl aspect-video">
+<img alt="Recruitment Team" class="w-full h-full object-cover" data-alt="A diverse group of professional consultants in a bright, modern corporate office setting engaged in a collaborative strategy meeting. The environment is minimalist with high-key lighting, featuring glass walls and ergonomic furniture that reflect a high-end, efficient consultancy atmosphere. The color palette is clean, dominated by soft whites and professional blue accents, projecting an image of reliability and contemporary recruitment expertise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZh9zO0a0O-_Z0yF8DQRkGddlDWiMkacbfOm1ub0CU0twWFh1h9OvItU_579-IqjWrgRVV411wVVjqnR4zCdyXP6hl_H-Eh6OvmcpcVf8Um5U8zpYmS2xkj-ePYYpVI5cwkiwPtAiGO_-zh9scG6nvCT6b2vNkSLaxLn-Bb0zrtngRM9PVVIXVYUZCOJ6GdicY7rWtT5FTkHrNdRLioDdY8dpeVx9op7NmFRVDE1hzjQUDaE48jiSD08vyfrGRkMlmIj6Y8S9p9Sw"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary p-lg rounded-xl text-on-primary hidden md:block shadow-lg">
+<div class="text-headline-lg font-headline-lg">15+</div>
+<div class="text-label-sm font-label-sm uppercase tracking-wider">Years of Excellence</div>
+</div>
+</div>
+<div class="flex flex-col gap-md">
+<span class="text-secondary font-label-sm uppercase tracking-widest">About Our Firm</span>
+<h2 class="text-on-surface font-headline-lg text-headline-lg">Your Strategic Partner in Human Capital</h2>
+<p class="text-on-surface-variant font-body-md text-body-md">
+                            SENHR Manpower Consultancy stands as a beacon of professional excellence in the recruitment industry. We specialize in identifying talent that doesn't just fill a role, but drives your business vision forward. Our human-centric approach ensures that every placement is a perfect cultural and professional fit.
+                        </p>
+<div class="mt-md">
+<a class="text-primary font-label-md text-label-md inline-flex items-center gap-xs hover:gap-sm transition-all" href="#">
+                                Learn More About Us <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Services Preview -->
+<section class="py-xxl bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-xl">
+<h2 class="text-on-surface font-headline-lg text-headline-lg mb-sm">Tailored HR Solutions</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto font-body-md text-body-md">Comprehensive manpower services designed to streamline your operations and empower your workforce.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Recruitment Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/30 group">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary mb-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="person_search">person_search</span>
+</div>
+<h3 class="text-headline-md font-headline-md mb-xs">Recruitment</h3>
+<p class="text-on-surface-variant text-label-md font-label-md">Strategic sourcing of top-tier talent across various industries and seniority levels.</p>
+</div>
+<!-- Staffing Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/30 group">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary mb-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<h3 class="text-headline-md font-headline-md mb-xs">Staffing</h3>
+<p class="text-on-surface-variant text-label-md font-label-md">Flexible temporary and permanent staffing solutions to meet your dynamic business needs.</p>
+</div>
+<!-- HR Consulting Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/30 group">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary mb-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="settings_suggest">settings_suggest</span>
+</div>
+<h3 class="text-headline-md font-headline-md mb-xs">HR Consulting</h3>
+<p class="text-on-surface-variant text-label-md font-label-md">Expert guidance on organizational structure, compliance, and employee relations.</p>
+</div>
+<!-- Payroll Card -->
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/30 group">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary mb-md group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<h3 class="text-headline-md font-headline-md mb-xs">Payroll</h3>
+<p class="text-on-surface-variant text-label-md font-label-md">Seamless payroll management ensuring accuracy, compliance, and timely disbursements.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Why Choose Us -->
+<section class="py-xxl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="bg-white rounded-xxl p-xl md:p-xxl shadow-sm overflow-hidden relative">
+<div class="absolute top-0 right-0 p-xxl opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[160px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="relative z-10">
+<h2 class="text-on-surface font-headline-lg text-headline-lg mb-xl text-center md:text-left">Why Industry Leaders Choose SENHR</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="flex flex-col gap-sm items-center md:items-start">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="psychology">psychology</span>
+<h4 class="text-headline-md font-headline-md">Expert Team</h4>
+<p class="text-on-surface-variant text-body-md text-center md:text-left">Our consultants possess deep domain knowledge in specialized industry verticals.</p>
+</div>
+<div class="flex flex-col gap-sm items-center md:items-start">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="public">public</span>
+<h4 class="text-headline-md font-headline-md">Global Reach</h4>
+<p class="text-on-surface-variant text-body-md text-center md:text-left">Access an international database of high-caliber professionals across borders.</p>
+</div>
+<div class="flex flex-col gap-sm items-center md:items-start">
+<span class="material-symbols-outlined text-primary text-[40px]" data-icon="speed">speed</span>
+<h4 class="text-headline-md font-headline-md">Fast Placement</h4>
+<p class="text-on-surface-variant text-body-md text-center md:text-left">Our streamlined process reduces time-to-hire by 40% compared to industry averages.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Testimonials -->
+<section class="py-xxl">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-xl">
+<span class="text-secondary font-label-sm uppercase tracking-widest">Testimonials</span>
+<h2 class="text-on-surface font-headline-lg text-headline-lg">What Our Partners Say</h2>
+</div>
+<div class="relative overflow-hidden p-xs">
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex-1 bg-surface-container-lowest p-xl rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex text-secondary mb-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<blockquote class="text-on-surface-variant italic mb-xl font-body-lg text-body-lg">
+                                "SENHR transformed our recruitment process. Their ability to understand our unique culture and find candidates who truly resonate with our values was remarkable."
+                            </blockquote>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Client" class="w-full h-full object-cover" data-alt="A portrait of a male corporate executive in a sharp navy suit, smiling confidently. The lighting is soft and professional against a neutral, high-key studio background that emphasizes clarity and trust. The visual style is premium and corporate, matching the reliability and human-centric values of a high-end manpower consultancy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTxe31Mx6nt4DFywnIRNUTPgKTUoT_Iy4w2thkJam4QtdofaxnT67_-WKJKV9lOiWJqjxLO9fdW5bswHyL2PrRAJUKF5-rXW-iPUhFofygXRxnvHCIPGTsuS91Q6TYb0h2ohcCOuWzdZGoeuMGSvFYGuaW3i5iKetRGZusTpnuFdk3xhMcyA4PJdUFgjaOe1y7272h79blMoZu-bV7YTPdES6qjM6rGVJLlECTda_FwyEtFaM7It2ZDpQ84lwwy4R7Ll3pyBWfh4k"/>
+</div>
+<div>
+<div class="font-headline-md text-label-md">David Richardson</div>
+<div class="text-on-surface-variant text-label-sm">Director, TechGlobal Inc.</div>
+</div>
+</div>
+</div>
+<div class="flex-1 bg-surface-container-lowest p-xl rounded-xl shadow-sm border border-outline-variant/10 hidden md:flex flex-col">
+<div class="flex text-secondary mb-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<blockquote class="text-on-surface-variant italic mb-xl font-body-lg text-body-lg">
+                                "Their professionalism and speed are unmatched. We were able to scale our department in record time thanks to the dedicated efforts of the SENHR team."
+                            </blockquote>
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Client" class="w-full h-full object-cover" data-alt="A professional headshot of a female HR manager, dressed in elegant business attire, looking directly at the camera with a warm, expert expression. The background is a blurred modern office interior with soft daytime lighting, reinforcing a welcoming and agile professional identity. The overall aesthetic is one of corporate excellence and approachability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJj7LVfJeLKF2aeDe8UI8VN8f17PsL1BC07p-eq25VSas3-t4rVj2drDBbooB-wAJQhcWvl-JQ9wTiIe-YgeRGI287n0ihyep2Hxy_hsvHDH7i9RX30PAaZ9wpJdZKpOSr2DwPxbar5rByu7AFtiH0APiXkR5CdLzO1VdF0rqnlbiyQcVmS8Nb5MS0taRZPl8TF3nLn4BLwnWdMfEa34SNmLQQvHqnvtDfG20ckvZGMa8qgi6UheKtyKPmJTDBTMnFI0QXJrKH0Lw"/>
+</div>
+<div>
+<div class="font-headline-md text-label-md">Sarah Jenkins</div>
+<div class="text-on-surface-variant text-label-sm">HR Manager, Logistics Hub</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary full-width rounded-t-none border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-xxl max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md text-on-tertiary mb-md">SENHR</div>
+<p class="text-on-tertiary/70 font-body-md text-body-md mb-md">
+                    Leading the way in human resources and strategic staffing across the globe.
+                </p>
+<div class="flex gap-sm">
+<a class="w-10 h-10 rounded-full bg-on-tertiary/10 flex items-center justify-center hover:bg-on-tertiary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-on-tertiary/10 flex items-center justify-center hover:bg-on-tertiary/20 transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-widest text-secondary-fixed mb-md">Quick Links</h4>
+<ul class="flex flex-col gap-sm">
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Home</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">About</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Services</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-widest text-secondary-fixed mb-md">Support</h4>
+<ul class="flex flex-col gap-sm">
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Contact Us</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Privacy Policy</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">Terms of Service</a></li>
+<li><a class="text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all text-body-md font-body-md" href="#">FAQs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-md font-label-md uppercase tracking-widest text-secondary-fixed mb-md">Newsletter</h4>
+<p class="text-on-tertiary/70 text-label-sm font-label-sm mb-md">Stay updated with the latest industry insights and job market trends.</p>
+<form class="flex flex-col gap-xs">
+<input class="bg-on-tertiary/5 border border-on-tertiary/20 rounded-lg px-md py-sm focus:ring-2 focus:ring-primary-fixed-dim focus:outline-none placeholder:text-on-tertiary/40" placeholder="Your Email Address" type="email"/>
+<button class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md py-sm rounded-lg hover:bg-secondary-fixed-dim transition-all">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop py-lg border-t border-outline-variant/10 text-center">
+<p class="text-on-tertiary/50 font-label-sm text-label-sm">© 2024 SENHR Manpower Consultancy. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c5c5d3",
+                    "on-tertiary-fixed": "#151c27",
+                    "surface-container-low": "#f3f4f6",
+                    "on-tertiary-container": "#a5acbb",
+                    "on-surface-variant": "#444651",
+                    "surface-dim": "#d9dadc",
+                    "on-primary-container": "#90a8ff",
+                    "surface-container-high": "#e7e8ea",
+                    "inverse-surface": "#2e3132",
+                    "primary-fixed": "#dce1ff",
+                    "secondary": "#0058be",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#edeef0",
+                    "tertiary-container": "#39404d",
+                    "on-background": "#191c1e",
+                    "tertiary-fixed": "#dce2f3",
+                    "surface-bright": "#f8f9fb",
+                    "on-primary-fixed-variant": "#264191",
+                    "tertiary": "#232a36",
+                    "background": "#f8f9fb",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#2170e4",
+                    "primary-container": "#1e3a8a",
+                    "outline": "#757682",
+                    "inverse-on-surface": "#f0f1f3",
+                    "secondary-fixed": "#d8e2ff",
+                    "primary": "#00236f",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e1e2e4",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "surface": "#f8f9fb",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#b6c4ff",
+                    "surface-tint": "#4059aa",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-primary-fixed": "#00164e",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "on-surface": "#191c1e",
+                    "on-secondary-fixed": "#001a42",
+                    "surface-variant": "#e1e2e4",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "on-tertiary-fixed-variant": "#404754"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "md": "16px",
+                    "container-max": "1280px",
+                    "lg": "24px",
+                    "xxl": "48px",
+                    "margin-desktop": "40px",
+                    "sm": "12px",
+                    "gutter": "24px",
+                    "xl": "32px",
+                    "xs": "8px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="sticky top-0 full-width bg-surface/90 dark:bg-surface-container-highest/90 backdrop-blur-md shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-weight="fill">corporate_fare</span>
+</div>
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">SENHR</span>
+</div>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors font-label-md" href="home.html">Home</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors font-label-md" href="about.html">About</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors font-label-md" href="services.html">Services</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-semibold border-b-2 border-secondary pb-1 font-label-md" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors font-label-md" href="contact.html">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg text-label-md font-label-md hover:opacity-80 active:scale-95 transition-all">
+                Hire Talent
+            </button>
+</div>
+</header>
+<main class="min-h-screen">
+<!-- Hero / Page Header Section -->
+<section class="py-xxl px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto text-center">
+<h1 class="font-headline-lg text-headline-lg md:text-display-lg text-primary mb-md">Gallery</h1>
+<p class="max-w-2xl mx-auto text-on-surface-variant font-body-lg text-body-lg">
+                    Explore the vibrant culture and professional environments that define SENHR. From training excellence to team milestones, witness our commitment to manpower quality.
+                </p>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="py-xl px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto flex flex-wrap justify-center gap-sm">
+<button class="px-xl py-xs rounded-full bg-primary text-on-primary font-label-md transition-all">All</button>
+<button class="px-xl py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-outline-variant/30 font-label-md transition-all">Office</button>
+<button class="px-xl py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-outline-variant/30 font-label-md transition-all">Events</button>
+<button class="px-xl py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-outline-variant/30 font-label-md transition-all">Training</button>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="pb-xxl px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Gallery Item 1: Office -->
+<div class="group relative overflow-hidden rounded-xl bg-white shadow-sm transition-all hover:shadow-lg">
+<img alt="Modern Office Space" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A bright, modern corporate office interior with high ceilings and large windows letting in natural sunlight. Several professionals are seen working at clean, minimalist desks in the background. The aesthetic is professional and airy, dominated by neutral whites, soft greys, and corporate blue accents, reflecting a high-end manpower consultancy environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaVzHU1kDhNQdRZ3WCckSkoLQlcO5DbtYC40zcRJQQKAmIOO6QJs0FBFrEog8FYolbH_O_N3R-K50lpaTLBo-IoOSbquqYYjAqQCbGIwwndKKyDYCJGNrFozpuKMlROenf_ecqFnst8xnzX-ADXwFWz9czb3tWuVlw-qq5-5jVPuhsq4q9mMnIPYxRLvEpH1EGxEqiQPfXPQNYpeoihACpbEXP__IZ6_yCP-sPucY187f0-GD84g4buEVMm7avrWfQ5DkJWSsaZjE"/>
+<div class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-xl">
+<span class="text-on-primary font-label-sm uppercase tracking-wider mb-base">Office</span>
+<h3 class="text-on-primary font-headline-md text-headline-md">Modern Workspace</h3>
+</div>
+</div>
+<!-- Gallery Item 2: Training -->
+<div class="group relative overflow-hidden rounded-xl bg-white shadow-sm transition-all hover:shadow-lg">
+<img alt="Training Session" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional training seminar room where a diverse group of adults is focused on a presentation. The lighting is soft and professional, highlighting a clean educational setting with modern technology. The scene conveys a sense of growth and development within the manpower industry, using a palette of calm blues and professional whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOLdsWEUTNbMzho1xrRwiavAwubUYS4Z6wKr7qynbtDKJriNBLTbh5LZhM9W4Jt8mjOHymEXFKzDgc4u4Z3YJCVHPE_wZRwuHooMnCDKH8VF41L7JKah9oZC1jm_MO9OQJQq9R27C_kRygtVJ6ywV1ID0n9soBM7PzMeKpR0V0OgcBEd7VEd6K1KbSUDbZSPfnlDuzX3IqQqpuzPzt5WDd1fHTD0o4zfutkpPcK6QxEpH68tYFHtMKYrYFdSsMz3mdTZn7PzSiZVw"/>
+<div class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-xl">
+<span class="text-on-primary font-label-sm uppercase tracking-wider mb-base">Training</span>
+<h3 class="text-on-primary font-headline-md text-headline-md">Skill Enhancement</h3>
+</div>
+</div>
+<!-- Gallery Item 3: Events -->
+<div class="group relative overflow-hidden rounded-xl bg-white shadow-sm transition-all hover:shadow-lg">
+<img alt="Corporate Event" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An elegant corporate event setting with professionals networking in a sophisticated banquet hall. Warm ambient lighting creates a welcoming yet prestigious atmosphere. The background shows blurred groups of people in business attire, symbolizing successful placement and industry connections, with a refined color scheme of navy and gold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVUx_HOpWqOVWZSMXKA2FlvtBJn9MQQOoEQEPyEFKbWwJdwvSF1X2mtCtzJhbyrnduAqT61PWgn5OA3lAinVy5Grk6fTWpyqlmbcA1k2YGvUB0vkOq0sdxRjLtZvG2BqhZWUUci8Srt9x5-dWCLK5Qvk_gNldAI_JW156tj_kUrsBmeZeeS1x7LqxsQRy0Z43maVzjamoZQVTkhQuQLhaMgUZZP3YARaftcq98L-snlvtkVGSQtRnkuQPqVY1EbE6dl9-HwOcQNu4"/>
+<div class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-xl">
+<span class="text-on-primary font-label-sm uppercase tracking-wider mb-base">Events</span>
+<h3 class="text-on-primary font-headline-md text-headline-md">Annual Conference</h3>
+</div>
+</div>
+<!-- Gallery Item 4: Office -->
+<div class="group relative overflow-hidden rounded-xl bg-white shadow-sm transition-all hover:shadow-lg">
+<img alt="Team Collaboration" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A close-up shot of a diverse team of recruiters collaborating over a laptop in a bright sunlit office. Their expressions are focused and positive, showcasing the human-centric approach of SENHR. The style is contemporary and warm, emphasizing reliability and teamwork through a clean corporate photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4xSXUkH-kuQgBgU3nWkbx5pj0bePtP04oO_HZmymMVZgUxFcgvUY1B1g4ggv8UMSNLRe1Qsoa-ghTSfJ5MzAIWE18GgnP6mlrXR9Yalp91GDe8w6v8kgTMv_goaejI33H6wu_pk1nH0bPVkC5uwwK851CgxHZZWd6iZfYOzOFiB_3xJmAKhTIKnMPSW_G2qaoyxqGYu7CpDzPFdtAfd-_4cpGRR6QSxUSMJFBsJRrVehkwEHiXiUJY2Q4XkFbqKJb0EX9oJudv7s"/>
+<div class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-xl">
+<span class="text-on-primary font-label-sm uppercase tracking-wider mb-base">Office</span>
+<h3 class="text-on-primary font-headline-md text-headline-md">Team Collaboration</h3>
+</div>
+</div>
+<!-- Gallery Item 5: Training -->
+<div class="group relative overflow-hidden rounded-xl bg-white shadow-sm transition-all hover:shadow-lg">
+<img alt="Technical Training" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A hands-on technical training session featuring specialized equipment in a clean industrial workshop environment. A mentor is guiding a candidate through a process. The lighting is crisp and clear, highlighting efficiency and technical expertise. The color palette incorporates safe industrial yellows balanced with corporate blue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvEmmPcM7ShKNSAGfsUSVyIDvmD7SbwdLSg3tsjfbRxDiwJ8kcpPBfRbY3Z_FqKYXncYehSVo3nuNqOQ3ccRdS9lcwxOjFMXFmyXsji6SHmOLIZpHaHFVk0-qyEN8y7x8gp0lknsiyYXt1bQ0K4ohw0vgDzAH7hq5XliadByDNt3lZtjOkIzZCmKewsEp0GlFHaN7qeJ9o1kUV-ZnXByaW0Wb4EdME_CR36kteCSPhRy9x9_XZj7VNobSc3qhVuG5TiJzlWfA2nDY"/>
+<div class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-xl">
+<span class="text-on-primary font-label-sm uppercase tracking-wider mb-base">Training</span>
+<h3 class="text-on-primary font-headline-md text-headline-md">Technical Workshops</h3>
+</div>
+</div>
+<!-- Gallery Item 6: Events -->
+<div class="group relative overflow-hidden rounded-xl bg-white shadow-sm transition-all hover:shadow-lg">
+<img alt="Team Building" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A celebratory team building event outdoors with green landscaping in the background. Employees are seen laughing and participating in a group activity under bright, natural daylight. The mood is energetic and community-focused, reinforcing the agency's human-centric agility and positive work culture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOS1ffLGf7dQCA24q2-fmfZqXTR1Gl3xNXDGYw-ZMD6brF1cCvnqldgv6cy5hTH0TlRzjOlZCy8TqvbYgFpYk2C77Mcg6CI75cWXtRCc2GKfrBcYA6XW6Yv6TxUIaitKCEayIdr52QujJn4LBuw4P_g7qnSaMA7vIcI4JZiV3_cjoAj7OXcDM4TVlWwZ0s8fPuN5IXRrCzIr39ZnoPI2Ke3aypZrIRd4rT43YAb8FpW86ia_IImUKuY6GsrylwDTtToqtsPF7zE5A"/>
+<div class="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-xl">
+<span class="text-on-primary font-label-sm uppercase tracking-wider mb-base">Events</span>
+<h3 class="text-on-primary font-headline-md text-headline-md">Community Growth</h3>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width rounded-t-none bg-tertiary dark:bg-on-tertiary-fixed border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-xxl max-w-container-max mx-auto text-on-tertiary dark:text-tertiary-fixed">
+<div class="col-span-1 md:col-span-1">
+<span class="text-headline-md font-headline-md text-on-tertiary font-bold mb-md block">SENHR</span>
+<p class="text-body-md font-body-md opacity-80 max-w-xs">
+                    Your trusted partner in human resource solutions and talent management across global industries.
+                </p>
+</div>
+<div class="col-span-1">
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest mb-md">Quick Links</h4>
+<ul class="space-y-sm">
+<li><a class="text-body-md font-body-md text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all" href="#">Home</a></li>
+<li><a class="text-body-md font-body-md text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all" href="#">About</a></li>
+<li><a class="text-body-md font-body-md text-on-tertiary/80 hover:text-on-tertiary hover:underline transition-all" href="#">Services</a></li>
+<li><a class="text-secondary-fixed font-bold" href="#">Gallery</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest mb-md">Contact Us</h4>
+<ul class="space-y-sm text-body-md font-body-md opacity-80">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[20px]">location_on</span> Main Business Center, Suite 402</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[20px]">mail</span> info@senhr.com</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-[20px]">call</span> +1 (555) 000-SENHR</li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest mb-md">Newsletter</h4>
+<div class="flex gap-xs mt-md">
+<input class="bg-surface-container-highest/10 border-outline-variant/30 text-on-tertiary rounded-lg p-xs text-label-md flex-1" placeholder="Email address" type="email"/>
+<button class="bg-primary-container text-on-primary-container p-xs rounded-lg">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-lg border-t border-outline-variant/10 text-center">
+<p class="text-label-sm font-label-sm text-on-tertiary/60">© 2024 SENHR Manpower Consultancy. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
